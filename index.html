@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima Actual</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!--caja principal de la app-->
+    <div class="app">
+
+        <!--titulo-->
+        <h1>&#127780; Clima Ahora</h1>
+
+        <!--BUSCADOR-->
+        <form class="buscador" id="buscador">
+            <input type="text" id="ciudad" placeholder="Escribe una ciudad.. Ej: Huacho">
+            <button type="submit">&#128269; Buscar</button>
+        </form>
+
+        <!--aqui el js mostrara Cargando , o los errores-->
+        <p class="mensaje" id="mensaje"></p>
+
+        <!--CLIMA ACTUAL-->
+        <section class="actual oculto" id="actual">
+
+            <!--nombre de la ciudad, region y pais-->
+            <h2 id="lugar">Ciudad</h2>
+
+            <!--icono grande del clima-->
+            <div class="icono" id="icono">&#9728;</div>
+            
+            <!--temperatura grande-->
+            <p class="temperatura" id="temperatura">0°C</p>
+
+            <!--descripcion: despeado lluvia, etc-->
+            <p class="descripcion" id="descripcion">Despejado</p>
+
+            <!--detalle en 3 columnas-->
+            <div class="detalles">
+                <div class="detalle">
+                    <span class="etiqueta">Sensacion</span>
+                    <span class="valor" id="sensacion">0°C</span>
+                </div>
+                <div class="detalle">
+                    <span class="etiqueta">Humedad</span>
+                    <span class="valor" id="humedad">0%</span>
+                </div>
+                <div class="detalle">
+                    <span class="etiqueta">Viento</span>
+                    <span class="valor" id="viento">0 km/h</span>
+                </div>
+            </div>
+        </section>
+
+        <!--PRONOSTICO-->
+        <section class="pronostico oculto" id="pronostico">
+            <h3>próximos días</h3>
+
+            <!--el JS creara aqui una tarjetita por cada dia-->
+            <div class="dias" id="dias"></div>
+        </section>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
