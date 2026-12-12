@@ -3,7 +3,7 @@
 Buscador de clima en tiempo real: escribes una ciudad y te muestra el clima actual y el pronóstico de los próximos 7 días.
 
 ## Demo
-👉 [Ver proyecto en vivo](https://github.com/BrayanMontalvo/Busqueda-climas/)
+👉 [Ver proyecto en vivo](https://brayanmontalvo.github.io/Busqueda-climas/)
 
 ## Funciones
 - Buscar cualquier ciudad del mundo
